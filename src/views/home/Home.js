@@ -8,7 +8,7 @@ import { asset } from '../../config/demo'
 const Hero = () => (
   <section className="hero" id="inicio">
     <div className="in">
-      <div className="rule">Cámara Internacional Diplomática y Consular</div>
+      <div className="rule">Club Diplomático & Consular</div>
       <h1>
         Diplomacia, prestigio y <em>conexiones globales</em>
       </h1>
@@ -35,7 +35,7 @@ const Institucion = () => (
         <div className="rule">Quiénes somos</div>
         <h2>Un puente permanente entre la diplomacia y la empresa</h2>
         <p className="lead" style={{ marginTop: 20 }}>
-          La Cámara Internacional Diplomática y Consular (CIDC) facilita el acceso a información diplomática, consular
+          El Club Diplomático & Consular facilita el acceso a información diplomática, consular
           y empresarial a escala global, y reúne a profesionales, empresas, establecimientos distinguidos e
           instituciones que comparten una visión de excelencia y cooperación internacional.
         </p>
@@ -61,7 +61,7 @@ const Club = () => (
         <img className="photo" src={asset('/img/club.jpg')} alt="Ilustración de la fachada de una sede institucional con el emblema del Club Diplomático & Consular" />
       </figure>
       <div>
-        <div className="rule">El Club Internacional CIDC</div>
+        <div className="rule">Club Diplomático & Consular</div>
         <h2>Una comunidad selecta de establecimientos distinguidos</h2>
         <div className="club-body">
           <div className="chips stack">
@@ -105,7 +105,7 @@ const Beneficios = () => (
 )
 
 const DIFUSION = [
-  ['Directorio Oficial CIDC', 'Perfil corporativo, servicios y datos de contacto.'],
+  ['Directorio Oficial CDC', 'Perfil corporativo, servicios y datos de contacto.'],
   ['Recomendaciones institucionales', 'Ante miembros, delegaciones y organizaciones de la red.'],
   ['Redes sociales', 'Promoción periódica en los canales oficiales.'],
   ['Certificación de distinción', 'Reconocimiento institucional que se exhibe con orgullo.'],

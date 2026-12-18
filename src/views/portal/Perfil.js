@@ -33,7 +33,7 @@ const Perfil = () => {
 
   return (
     <>
-      <h2>Perfil en el Directorio CIDC</h2>
+      <h2>Perfil en el Directorio CDC</h2>
       <p className="muted">Esta información se publica en el Directorio Internacional y se comparte con la red.</p>
       <form className="fgrid" style={{ marginTop: 22 }} onSubmit={save} noValidate>
         <Field id="p_org" label="Nombre de la organización">

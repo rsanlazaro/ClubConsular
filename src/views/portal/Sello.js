@@ -8,7 +8,7 @@ import { absoluteUrl } from '../../config/demo'
 const Sello = () => {
   const { member } = useAuth()
   const toast = useToast()
-  const label = member.categoria === 'distinguido' ? 'Establecimiento Distinguido CIDC' : 'Miembro afiliado CIDC'
+  const label = member.categoria === 'distinguido' ? 'Establecimiento Distinguido CDC' : 'Miembro afiliado CDC'
   const code = `<a href="${absoluteUrl(`verificar/${member.folio}`)}" title="${label}">
   <img src="${absoluteUrl('img/logo-navy.png')}" alt="${label}" width="140">
 </a>`

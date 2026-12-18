@@ -46,7 +46,7 @@ const Verificar = () => {
           </>
         )}
         <p className="disc" style={{ textAlign: 'left' }}>
-          La membresía CIDC acredita la pertenencia a la red de la Cámara. No es un documento de identidad oficial
+          La membresía CDC acredita la pertenencia a la red del Club. No es un documento de identidad oficial
           consular o diplomático.
         </p>
         <Link className="btn line" to="/" style={{ marginTop: 16 }}>

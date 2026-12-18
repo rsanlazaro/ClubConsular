@@ -1,7 +1,7 @@
 import React from 'react'
 import { asset } from '../config/demo'
 
-const Seal = ({ label = 'Establecimiento Distinguido CIDC', sub = 'Cámara Internacional Diplomática y Consular', size }) => (
+const Seal = ({ label = 'Establecimiento Distinguido CDC', sub = 'Club Diplomático & Consular', size }) => (
   <div className="seal" style={size ? { width: size } : undefined}>
     <div>
       <img src={asset('/img/logo-gold.png')} alt="" />

@@ -1,4 +1,4 @@
-/** Contenido institucional tomado del Dossier Oficial y del documento de presentación de la CIDC. */
+/** Contenido institucional tomado del Dossier Oficial y del documento de presentación de la CDC. */
 
 export const SECTORES = [
   'Hoteles y resorts',
@@ -17,8 +17,8 @@ export const SECTORES = [
 // [título, descripción, trazo SVG 24x24]
 export const BENEFICIOS = [
   ['Reconocimiento internacional', 'Su organización forma parte de una red asociada a la diplomacia, la cooperación y el desarrollo empresarial.', 'M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z'],
-  ['Certificado oficial', 'Documento institucional que acredita su afiliación a la Cámara Internacional Diplomática y Consular.', 'M5 3h14v14H5zM8 7h8M8 10h8M8 13h5M14 17l1 4 2-1.5 2 1.5 1-4'],
-  ['Credencial CIDC', 'Credencial personalizada para identificación institucional, eventos y networking.', 'M3 6h18v12H3zM7 10h4M7 13h6M15.5 11.5a1.5 1.5 0 1 0 0-.01'],
+  ['Certificado oficial', 'Documento institucional que acredita su afiliación al Club Diplomático & Consular.', 'M5 3h14v14H5zM8 7h8M8 10h8M8 13h5M14 17l1 4 2-1.5 2 1.5 1-4'],
+  ['Credencial CDC', 'Credencial personalizada para identificación institucional, eventos y networking.', 'M3 6h18v12H3zM7 10h4M7 13h6M15.5 11.5a1.5 1.5 0 1 0 0-.01'],
   ['Sello oficial', 'Exhiba su afiliación en su web, redes, publicidad, material impreso y firmas electrónicas.', 'M12 3a6 6 0 1 0 0 12 6 6 0 1 0 0-12zM9 14l-2 7 5-2 5 2-2-7'],
   ['Directorio Oficial', 'Perfil con descripción, servicios, ubicación, contacto y enlaces corporativos.', 'M4 4h16v16H4zM4 9h16M9 9v11'],
   ['Difusión institucional', 'Publicaciones, redes oficiales, boletines internacionales y comunicados.', 'M3 11l14-6v14L3 13zM17 9a3 3 0 0 1 0 6M6 13l1 6h3l-1-5.5'],
@@ -45,10 +45,9 @@ export const DIR_FILTROS = [
 ]
 
 export const CONTACTO = {
-  web: 'www.sudominio.com',
-  email: 'contacto@sudominio.com',
-  telefono: 'Teléfono institucional',
+  web: 'www.clubdiplomaticoconsular.org',
+  email: 'info@clubdiplomaticoconsular.org',
 }
 
 export const AVISO_CREDENCIAL =
-  'La membresía y la credencial CIDC no constituyen, en ningún caso, un documento de identidad oficial consular o diplomático.'
+  'La membresía y la credencial del Club Diplomático & Consular no constituyen, en ningún caso, un documento de identidad oficial consular o diplomático, y no otorgan ninguna protección diplomática o consular a sus miembros.'

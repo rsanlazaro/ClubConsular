@@ -10,7 +10,7 @@ const Credencial = () => {
     <RequireActive title="Credencial internacional">
       <h2>Credencial internacional</h2>
       <p className="muted">
-        Credencial digital personalizada. Preséntela en eventos y actividades de la red CIDC; el código QR permite
+        Credencial digital personalizada. Preséntela en eventos y actividades de la red CDC; el código QR permite
         verificar su vigencia.
       </p>
       <div style={{ marginTop: 22 }}>

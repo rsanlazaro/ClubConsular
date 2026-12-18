@@ -251,7 +251,7 @@ const DirectorioInternacional = ({ standalone = false }) => {
                   {!loading && detail && !detail.items.length && (
                     <div className="dirx-empty">
                       <p>
-                        Aún no hay registros para {nombrePais}. La Cámara amplía el directorio de forma permanente; si
+                        Aún no hay registros para {nombrePais}. El Club amplía el directorio de forma permanente; si
                         conoce una representación o cámara que deba aparecer, escríbanos.
                       </p>
                     </div>

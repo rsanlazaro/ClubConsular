@@ -13,22 +13,22 @@ const PLANS = [
   {
     id: 'individual',
     name: 'Miembro Individual',
-    price: 180,
+    price: 290,
     for: 'Empresarios, diplomáticos, profesionales y líderes institucionales.',
     perks: ['Credencial internacional', 'Certificado oficial', 'Perfil en el directorio', 'Acceso a eventos'],
   },
   {
     id: 'corporativo',
     name: 'Miembro Corporativo',
-    price: 480,
+    price: 490,
     featured: true,
     for: 'Empresas, cámaras, asociaciones y organizaciones.',
-    perks: ['Todo lo de Individual', 'Uso del sello oficial CIDC', 'Difusión institucional', 'Perfil corporativo destacado'],
+    perks: ['Todo lo de Individual', 'Uso del sello oficial CDC', 'Difusión institucional', 'Perfil corporativo destacado'],
   },
   {
     id: 'distinguido',
     name: 'Miembro Distinguido',
-    price: 950,
+    price: 990,
     for: 'Entidades seleccionadas por su trayectoria y contribución.',
     perks: ['Todo lo de Corporativo', 'Designación Establecimiento Distinguido', 'Recomendaciones institucionales', 'Presentación en eventos'],
   },
@@ -37,7 +37,7 @@ const PLANS = [
     name: 'Miembro Honorario',
     price: 0,
     invite: true,
-    for: 'Otorgada por decisión del Consejo Internacional de la Cámara.',
+    for: 'Otorgada por decisión del consejo internacional del Club Diplomático & Consular.',
     perks: ['Reconocimiento del Consejo', 'Credencial y certificado', 'Acceso preferencial a eventos'],
   },
 ]
@@ -105,7 +105,7 @@ function seed() {
             id: 1,
             tipo: 'alta',
             categoria: 'distinguido',
-            monto: '950.00',
+            monto: '990.00',
             moneda: CURRENCY,
             paypal_order_id: 'DEMO-ORDER-0001',
             paypal_capture_id: 'DEMO-CAPTURE-0001',
@@ -139,7 +139,7 @@ function save() {
 
 // Eventos de ejemplo (backend/migrations/ensureSchema.js), con fechas siempre futuras
 const EVENTS = [
-  [1, 'Foro de Diplomacia Económica', 'Sede CIDC · Ciudad de México', 2],
+  [1, 'Foro de Diplomacia Económica', 'Sede CDC · Ciudad de México', 2],
   [2, 'Encuentro de Cooperación Institucional', 'Formato híbrido', 3],
   [3, 'Gala anual de Establecimientos Distinguidos', 'Sede por confirmar', 5],
 ].map(([id, titulo, lugar, months]) => ({ id, titulo, lugar, fecha: addMonths(today(), months), descripcion: null }))

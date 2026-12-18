@@ -10,7 +10,7 @@ const Credential = ({ member }) => {
     <div className="cred">
       <div className="t">
         Club Diplomático &amp; Consular
-        <small>Cámara Internacional Diplomática y Consular</small>
+        <small>Club Diplomático & Consular</small>
       </div>
       <img className="lg" src={asset('/img/logo-gold.png')} alt="" />
       <div className="nm">

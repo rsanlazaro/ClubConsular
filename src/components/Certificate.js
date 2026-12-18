@@ -7,14 +7,14 @@ const Certificate = ({ member }) => (
     <div className="in">
       <img src={asset('/img/logo-navy.png')} alt="" />
       <h3>Certificado Oficial de Membresía</h3>
-      <p>La Cámara Internacional Diplomática y Consular hace constar que</p>
+      <p>El Club Diplomático & Consular hace constar que</p>
       <div className="nm">{titular(member)}</div>
       <p>
         ha sido incorporado(a) como <b>{member.plan?.name}</b>
         {member.categoria === 'distinguido' && (
           <>
             {' '}
-            y recibe la designación de <b>Establecimiento Distinguido CIDC</b>
+            y recibe la designación de <b>Establecimiento Distinguido CDC</b>
           </>
         )}
         , en reconocimiento a su compromiso con la excelencia y la cooperación internacional.

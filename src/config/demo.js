@@ -5,7 +5,7 @@
 export const DEMO = import.meta.env.VITE_USE_API !== 'true'
 
 /** Cuenta precargada con membresía vigente. */
-export const DEMO_ACCOUNT = { email: 'miembro@demo.cidc.test', password: 'Demo2026' }
+export const DEMO_ACCOUNT = { email: 'miembro@demo.cdc.test', password: 'Demo2026' }
 
 /** Ruta pública de la app (en GitHub Pages incluye el nombre del repositorio). */
 export const BASE = import.meta.env.BASE_URL

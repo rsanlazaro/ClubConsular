@@ -176,7 +176,7 @@ const Afiliacion = ({ preselected }) => {
                   <Field id="ciudad" label="Ciudad" required error={errors.ciudad}>
                     <input id="ciudad" autoComplete="address-level2" value={form.ciudad} onChange={set('ciudad')} />
                   </Field>
-                  <Field id="descripcion" label="Descripción institucional (para el Directorio CIDC)" full>
+                  <Field id="descripcion" label="Descripción institucional (para el Directorio CDC)" full>
                     <textarea
                       id="descripcion"
                       maxLength={600}
@@ -195,14 +195,14 @@ const Afiliacion = ({ preselected }) => {
                     <label className="check">
                       <input type="checkbox" checked={form.acepto} onChange={set('acepto')} />
                       <span>
-                        Acepto el reglamento del Club y entiendo que la credencial CIDC{' '}
+                        Acepto el reglamento del Club y entiendo que la credencial CDC{' '}
                         <b>no es, en ningún caso, un documento de identidad oficial consular o diplomático</b>.
                       </span>
                     </label>
                     <div className="err">{errors.acepto || ''}</div>
                     <p className="confid small">
                       Sus datos son confidenciales: no se comparten con terceros. Solo la descripción institucional se
-                      publicará en el Directorio CIDC.
+                      publicará en el Directorio CDC.
                     </p>
                   </div>
                 </div>
@@ -272,7 +272,7 @@ const Afiliacion = ({ preselected }) => {
                 {done.payment ? (
                   <>
                     <h3 className="serif" style={{ color: 'var(--navy)', fontSize: 36 }}>
-                      Bienvenido a la Cámara
+                      Bienvenido al Club
                     </h3>
                     <p className="muted">Su pago fue recibido. Su folio de miembro es:</p>
                     <div className="folio">{done.member.folio}</div>

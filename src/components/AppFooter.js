@@ -9,7 +9,7 @@ const AppFooter = () => (
       <div>
         <img src={asset('/img/logo-gold.png')} alt="Club Diplomático & Consular" />
         <p>
-          Cámara Internacional Diplomática y Consular. Una red global de confianza, prestigio y oportunidades
+          Club Diplomático & Consular. Una red global de confianza, prestigio y oportunidades
           internacionales.
         </p>
       </div>
@@ -28,13 +28,11 @@ const AppFooter = () => (
           {CONTACTO.web}
           <br />
           {CONTACTO.email}
-          <br />
-          {CONTACTO.telefono}
         </p>
       </div>
     </div>
     <div className="legal">
-      © {new Date().getFullYear()} Cámara Internacional Diplomática y Consular · {AVISO_CREDENCIAL}
+      © {new Date().getFullYear()} Club Diplomático & Consular · {AVISO_CREDENCIAL}
     </div>
   </footer>
 )
